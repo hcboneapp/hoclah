@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Email HCB One App privately
+    url: mailto:hcbone888@gmail.com
+    about: For questions or anything you would rather not post publicly.
+  - name: Privacy policy
+    url: https://hcboneapp.github.io/hoclah/privacy
+    about: How HocLah handles your data (it collects none).

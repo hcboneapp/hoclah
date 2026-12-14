@@ -1,0 +1,72 @@
+name: Report a problem
+description: Something in HocLah doesn't work as expected.
+title: "[Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve HocLah. Issues are **public**: please don't include personal details
+        (email, phone number, photos of yourself). For anything private, email hcbone888@gmail.com.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem, and what you expected instead.
+      placeholder: When I tap Record in Shadowing, the app…
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it?
+      description: The steps that lead to the problem.
+      placeholder: |
+        1. Open Practice › Shadowing
+        2. Choose "Job interviews"
+        3. Tap Record
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: What were you learning?
+      options:
+        - English
+        - Vietnamese
+        - Not related to a language
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the app?
+      options:
+        - Lessons and exercises
+        - Speaking, shadowing or listening
+        - Review
+        - Stories, games or activities
+        - Creating a lesson (topic, camera, web page, file)
+        - Conversations
+        - Widgets or the share extension
+        - Settings, backup or data
+        - Something else
+  - type: input
+    id: app-version
+    attributes:
+      label: HocLah version
+      description: On your device, Settings › General › iPhone Storage › HocLah shows the version.
+      placeholder: "1.0.0"
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version
+      description: Settings › General › About on your device.
+      placeholder: iPhone 16 Pro, iOS 27.2
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots (optional)
+      description: Drag images here. Check they don't show personal information.
